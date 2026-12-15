@@ -660,6 +660,29 @@
         }
       ]
     },
+    
+{
+  "cve": "CVE-2026-125105",
+  "severity": "Low",
+  "vendor": "Wagtail",
+  "component": "Document Serving / SHA-1 Hash Validation",
+  "title": "Document Identification Through SHA-1 Hash Matching",
+  "desc": "An information disclosure vulnerability in Wagtail's document-serving endpoint allows an unauthenticated attacker who knows a document ID and a candidate SHA-1 hash to determine whether the document matches that hash, regardless of document access restrictions. The flaw does not expose document contents. CVSS 3.1: 3.7 (Low). CWE-280. Published August 20, 2026. GitHub's official security advisory credits Himanshu Anand (unknownhad) as the reporter.",
+  "links": [
+    {
+      "label": "GitHub Security Advisory",
+      "url": "https://github.com/advisories/GHSA-92hv-j533-69wc"
+    },
+    {
+      "label": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125105"
+    },
+    {
+      "label": "CVE.org",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-125105"
+    }
+  ]
+},
 {
   "cve": "CVE-2026-58058",
   "severity": "Moderate",
@@ -771,20 +794,20 @@
       ]
     },
     {
-      "cve": "CVE-2026-103289",
+      "cve": "CVE-2026-105681",
       "severity": "Moderate",
       "vendor": "Ghost",
       "component": "Comments / authorization",
       "title": "Comment Access-Control Bypass Through Insufficient Input Validation",
-      "desc": "Insufficient validation of input used by the comments feature could allow a member to bypass comment-access authorization. Affected ghost versions: >= 5.9.0 and < 6.44.1. Fixed in 6.44.1. CVSS 3.1: 6.5 (Moderate). CWE-943. Published 2026-08-11; CVE-2026-103289 was published on 2026-10-01.",
+      "desc": "Insufficient validation of input used by the comments feature could allow a member to bypass comment-access authorization. Affected ghost versions: >= 5.9.0 and < 6.44.1. Fixed in 6.44.1. CVSS 3.1: 6.5 (Moderate). CWE-943. Published 2026-08-11; CVE-2026-105681 was published on 2026-10-01.",
       "links": [
         {
           "label": "NVD",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103289"
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105681"
         },
         {
           "label": "CVE.org",
-          "url": "https://www.cve.org/CVERecord?id=CVE-2026-103289"
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-105681"
         },
         {
           "label": "GHSA",
