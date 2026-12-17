@@ -521,6 +521,72 @@
   "advisories": [
 
 {
+  "cve": "CVE-2026-131529",
+  "severity": "Moderate",
+  "vendor": "Cisco",
+  "component": "Cisco Secure Firewall ASA / FTD - SSL VPN",
+  "title": "Insufficient String Comparison → VPN Session Hijacking",
+  "desc": "An insufficient string comparison in the remote access SSL VPN authentication feature of Cisco Secure Firewall ASA and FTD Software could allow an unauthenticated remote attacker to hijack another user's pending VPN session using crafted HTTP requests. CVSS 3.1: 5.3 (Medium). Cisco Bug ID: CSCwx84192. Published December 16, 2026. Cisco explicitly credits Himanshu Anand of watchTowr for reporting this vulnerability.",
+  "links": [
+    {
+      "label": "Cisco Security Advisory",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x"
+    },
+    {
+      "label": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131529"
+    },
+    {
+      "label": "CVE.org",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-131529"
+    }
+  ]
+},
+{
+  "cve": "CVE-2026-131527",
+  "severity": "Moderate",
+  "vendor": "Cisco",
+  "component": "Cisco Secure Firewall ASA / FTD - SSL VPN",
+  "title": "Improper Login Request Validation → SSL VPN Login Hijacking",
+  "desc": "Incorrect generation and validation of SSL VPN login requests could allow an unauthenticated remote attacker to hijack another user's in-progress authentication attempt and establish a VPN connection without a password. CVSS 3.1: 6.8 (Medium). Cisco Bug ID: CSCwu42507. Published December 16, 2026. Jointly reported by Himanshu Anand of watchTowr and Ilyass El Hadi of Armadin, as explicitly acknowledged by Cisco.",
+  "links": [
+    {
+      "label": "Cisco Security Advisory",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x"
+    },
+    {
+      "label": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131527"
+    },
+    {
+      "label": "CVE.org",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-131527"
+    }
+  ]
+},
+{
+  "cve": "CVE-2026-131526",
+  "severity": "Moderate",
+  "vendor": "Cisco",
+  "component": "Cisco Secure Firewall ASA / FTD - SSL VPN",
+  "title": "Predictable Authentication Fields → Remote VPN Login Denial of Service",
+  "desc": "Predictable fields in remote access SSL VPN authentication requests could allow an unauthenticated remote attacker to cancel another user's in-progress multifactor authentication or password challenge, resulting in a denial of service for that user. CVSS 3.1: 5.3 (Medium). Cisco Bug ID: CSCwu42507. Published December 16, 2026. Jointly reported by Himanshu Anand of watchTowr and Ilyass El Hadi of Armadin, as explicitly acknowledged by Cisco.",
+  "links": [
+    {
+      "label": "Cisco Security Advisory",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x"
+    },
+    {
+      "label": "NVD",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131526"
+    },
+    {
+      "label": "CVE.org",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-131526"
+    }
+  ]
+},
+{
   "cve": "CVE-2026-147949",
   "severity": "Low",
   "vendor": "Google",
