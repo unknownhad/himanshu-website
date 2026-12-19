@@ -216,6 +216,18 @@ function renderPage(content, blogPosts) {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
+/* Featured resources */
+.hero-features{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1rem;max-width:42rem;margin:1.75rem auto 0;text-align:left}
+.hero-features a{--tone:var(--accent);display:grid;gap:.5rem;padding:1.1rem 1.25rem;background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:var(--radius);text-decoration:none;overflow-wrap:anywhere}
+.hero-features .channel{--tone:#ff8585}
+@media(prefers-color-scheme:light){.hero-features a{--tone:#11753c}.hero-features .channel{--tone:#bb2738}}
+.hero-features a:is(:hover,:focus-visible){background:var(--card-hover);border-color:var(--tone);text-decoration:none}
+.hero-features a:focus-visible{outline:2px solid var(--tone);outline-offset:3px}
+.hero-features span{display:flex;align-items:center;gap:.55rem;color:var(--tone);font:700 .75rem/1.5 var(--font-mono);letter-spacing:.07em;text-transform:uppercase}
+.hero-features strong{font:700 1.22rem/1.3 var(--font-body)}
+.hero-features small{display:flex;justify-content:space-between;align-items:center;font:500 .9rem/1.5 var(--font-body)}
+.hero-features b{font-size:1.15rem;color:var(--tone)}
+
 :root{--bg:#0a0a0f;--bg-alt:#0f1117;--card:#13151c;--card-hover:#181b24;--text:#e2e8f0;--text-muted:#8892a4;--accent:#4ade80;--accent-dim:rgba(74,222,128,0.12);--accent-ring:rgba(74,222,128,0.3);--border:#1e2330;--link:#4ade80;--link-hover:#86efac;--radius:12px;--radius-sm:8px;--shadow:0 4px 16px rgba(0,0,0,0.3);--font-body:'Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--font-mono:'JetBrains Mono','Fira Code','Consolas',monospace;--container:68ch;--nav-h:56px}
 @media(prefers-color-scheme:light){:root{--bg:#f8f9fb;--bg-alt:#f1f3f7;--card:#fff;--card-hover:#f5f7fa;--text:#1a1d26;--text-muted:#5a6377;--accent:#16a34a;--accent-dim:rgba(22,163,74,0.08);--accent-ring:rgba(22,163,74,0.25);--border:#e2e5ec;--link:#16a34a;--link-hover:#15803d;--shadow:0 4px 16px rgba(0,0,0,0.06)}}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 1rem)}body{font-family:var(--font-body);font-size:16px;line-height:1.7;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}img{max-width:100%;display:block}a{color:var(--link);text-decoration:none;transition:color .15s}a:hover{color:var(--link-hover)}
@@ -265,6 +277,18 @@ footer{text-align:center;padding:2rem 1rem;font-family:var(--font-mono);font-siz
       <a class="btn" href="https://github.com/unknownhad" target="_blank" rel="noopener noreferrer">${ICONS.github} GitHub</a>
       <a class="btn" href="https://twitter.com/anand_himanshu" target="_blank" rel="noopener noreferrer">${ICONS.twitter} X / Twitter</a>
       <a class="btn" href="#contact">${ICONS.mail} Contact</a>
+    </div>
+    <div class="hero-features" role="group" aria-label="Featured resources">
+      <a href="https://exploittutorial.himanshuanand.com/">
+        <span><svg aria-hidden="true" width="22" height="18" viewBox="0 0 22 18" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="1" y="1" width="20" height="16" rx="3"/><path d="m5 6 3 3-3 3m5 0h6"/></svg>Interactive course</span>
+        <strong>Binary Exploitation</strong>
+        <small>Start the visual tutorial <b aria-hidden="true">↗</b></small>
+      </a>
+      <a class="channel" href="https://www.youtube.com/@UnknownOffset">
+        <span><svg aria-hidden="true" width="22" height="18" viewBox="0 0 22 18" fill="currentColor"><path fill-rule="evenodd" d="M5 1h12q5 0 5 5v6q0 5-5 5H5q-5 0-5-5V6q0-5 5-5ZM9 5v8l6-4Z"/></svg>YouTube</span>
+        <strong>UnknownOffset</strong>
+        <small>Watch my videos <b aria-hidden="true">↗</b></small>
+      </a>
     </div>
   </header>
 
